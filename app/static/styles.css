@@ -15,6 +15,8 @@
   --shadow-sm: 0 3px 10px rgba(59, 42, 26, 0.10);
   --radius: 20px;
   --header-h: 84px;
+  --font-body: "Nunito", "Segoe UI", Tahoma, Verdana, system-ui, sans-serif;
+  --font-display: "Baloo 2", "Nunito", "Segoe UI", system-ui, sans-serif;
   font-size: 16px;
 }
 
@@ -28,12 +30,13 @@ body {
     radial-gradient(ellipse at 0% 340px, rgba(143, 209, 79, 0.28), transparent 420px),
     linear-gradient(180deg, #aee3ff 0%, var(--bg) 280px, #eefbd8 100%);
   color: var(--ink);
-  font-family: "Segoe UI", Tahoma, Verdana, system-ui, sans-serif;
+  font-family: var(--font-body);
+  font-weight: 600;
   line-height: 1.55;
   min-height: 100vh;
 }
 
-h1, h2, h3 { margin: 0; line-height: 1.3; }
+h1, h2, h3 { margin: 0; line-height: 1.25; font-family: var(--font-display); }
 p { margin: 0; }
 button { font: inherit; cursor: pointer; }
 input, textarea { font: inherit; color: inherit; }
@@ -116,6 +119,7 @@ input, textarea { font: inherit; color: inherit; }
   border-radius: 999px;
   padding: 10px 16px;
   font-weight: 800;
+  font-family: var(--font-display);
   transition: background 0.2s, transform 0.1s;
   white-space: nowrap;
 }
@@ -362,7 +366,8 @@ input, textarea { font: inherit; color: inherit; }
   border-radius: 12px;
   padding: 8px 10px;
   font-weight: 800;
-  font-size: 0.9rem;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
   transition: background 0.16s, color 0.16s, transform 0.1s;
   text-shadow: 0 1px 0 rgba(46,125,50,0.45);
 }
@@ -534,7 +539,8 @@ input, textarea { font: inherit; color: inherit; }
   border-radius: 14px;
   padding: 12px 20px;
   font-weight: 800;
-  font-size: 1rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
   transition: background 0.18s, transform 0.1s;
   width: 100%;
   text-shadow: 0 1px 0 rgba(146,64,0,0.45);
