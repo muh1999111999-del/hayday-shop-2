@@ -1,0 +1,1330 @@
+{
+  "egg": {
+    "available": true,
+    "quantity": 999
+  },
+  "milk": {
+    "available": true,
+    "quantity": 999
+  },
+  "bacon": {
+    "available": true,
+    "quantity": 999
+  },
+  "goat_milk": {
+    "available": true,
+    "quantity": 999
+  },
+  "wool": {
+    "available": true,
+    "quantity": 999
+  },
+  "cream": {
+    "available": true,
+    "quantity": 999
+  },
+  "butter": {
+    "available": true,
+    "quantity": 999
+  },
+  "cheese": {
+    "available": true,
+    "quantity": 999
+  },
+  "goat_cheese": {
+    "available": true,
+    "quantity": 999
+  },
+  "sugar": {
+    "available": true,
+    "quantity": 999
+  },
+  "brown_sugar": {
+    "available": true,
+    "quantity": 999
+  },
+  "bread": {
+    "available": true,
+    "quantity": 999
+  },
+  "corn_bread": {
+    "available": true,
+    "quantity": 999
+  },
+  "cookie": {
+    "available": true,
+    "quantity": 999
+  },
+  "raspberry_muffin": {
+    "available": true,
+    "quantity": 999
+  },
+  "blueberry_muffin": {
+    "available": true,
+    "quantity": 999
+  },
+  "potato_bread": {
+    "available": true,
+    "quantity": 999
+  },
+  "banana_bread": {
+    "available": true,
+    "quantity": 999
+  },
+  "pizza": {
+    "available": true,
+    "quantity": 999
+  },
+  "garlic_bread": {
+    "available": true,
+    "quantity": 999
+  },
+  "cream_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "chocolate_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "carrot_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "cheesecake": {
+    "available": true,
+    "quantity": 999
+  },
+  "strawberry_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "lemon_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "apple_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "pumpkin_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "carrot_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "lemon_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "peach_tart": {
+    "available": true,
+    "quantity": 999
+  },
+  "chocolate_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "shepherds_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "apple_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "cherry_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "tomato_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "carrot_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "berry_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "orange_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "pineapple_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "mango_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "grape_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "watermelon_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "passion_fruit_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "guava_juice": {
+    "available": true,
+    "quantity": 999
+  },
+  "apple_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "raspberry_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "blackberry_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "cherry_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "strawberry_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "peach_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "grape_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "plum_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "passion_fruit_jam": {
+    "available": true,
+    "quantity": 999
+  },
+  "vanilla_icecream": {
+    "available": true,
+    "quantity": 999
+  },
+  "chocolate_icecream": {
+    "available": true,
+    "quantity": 999
+  },
+  "strawberry_icecream": {
+    "available": true,
+    "quantity": 999
+  },
+  "cherry_popsicle": {
+    "available": true,
+    "quantity": 999
+  },
+  "peach_icecream": {
+    "available": true,
+    "quantity": 999
+  },
+  "mint_icecream": {
+    "available": true,
+    "quantity": 999
+  },
+  "banana_split": {
+    "available": true,
+    "quantity": 999
+  },
+  "orange_sorbet": {
+    "available": true,
+    "quantity": 999
+  },
+  "caramel_apple": {
+    "available": true,
+    "quantity": 999
+  },
+  "toffee": {
+    "available": true,
+    "quantity": 999
+  },
+  "chocolate": {
+    "available": true,
+    "quantity": 999
+  },
+  "lollipop": {
+    "available": true,
+    "quantity": 999
+  },
+  "jelly_beans": {
+    "available": true,
+    "quantity": 999
+  },
+  "cotton_candy": {
+    "available": true,
+    "quantity": 999
+  },
+  "honey_peanuts": {
+    "available": true,
+    "quantity": 999
+  },
+  "sesame_brittle": {
+    "available": true,
+    "quantity": 999
+  },
+  "tomato_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "pumpkin_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "potato_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "mushroom_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "noodle_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "fresh_pasta": {
+    "available": true,
+    "quantity": 999
+  },
+  "pasta_carbonara": {
+    "available": true,
+    "quantity": 999
+  },
+  "veggie_lasagna": {
+    "available": true,
+    "quantity": 999
+  },
+  "spicy_pasta": {
+    "available": true,
+    "quantity": 999
+  },
+  "mushroom_pasta": {
+    "available": true,
+    "quantity": 999
+  },
+  "egg_sandwich": {
+    "available": true,
+    "quantity": 999
+  },
+  "bacon_toast": {
+    "available": true,
+    "quantity": 999
+  },
+  "honey_toast": {
+    "available": true,
+    "quantity": 999
+  },
+  "cucumber_sandwich": {
+    "available": true,
+    "quantity": 999
+  },
+  "onion_melt": {
+    "available": true,
+    "quantity": 999
+  },
+  "hummus_wrap": {
+    "available": true,
+    "quantity": 999
+  },
+  "feta_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "blt_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "fruit_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "coleslaw": {
+    "available": true,
+    "quantity": 999
+  },
+  "pasta_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "sushi_roll": {
+    "available": true,
+    "quantity": 999
+  },
+  "big_sushi_roll": {
+    "available": true,
+    "quantity": 999
+  },
+  "egg_sushi": {
+    "available": true,
+    "quantity": 999
+  },
+  "lobster_sushi": {
+    "available": true,
+    "quantity": 999
+  },
+  "rice_ball": {
+    "available": true,
+    "quantity": 999
+  },
+  "taco": {
+    "available": true,
+    "quantity": 999
+  },
+  "fish_taco": {
+    "available": true,
+    "quantity": 999
+  },
+  "nachos": {
+    "available": true,
+    "quantity": 999
+  },
+  "quesadilla": {
+    "available": true,
+    "quantity": 999
+  },
+  "hamburger": {
+    "available": true,
+    "quantity": 999
+  },
+  "fish_burger": {
+    "available": true,
+    "quantity": 999
+  },
+  "grilled_lamb_skewer": {
+    "available": true,
+    "quantity": 999
+  },
+  "bacon_and_eggs": {
+    "available": true,
+    "quantity": 999
+  },
+  "pancake": {
+    "available": true,
+    "quantity": 999
+  },
+  "fish_and_chips": {
+    "available": true,
+    "quantity": 999
+  },
+  "grilled_onion": {
+    "available": true,
+    "quantity": 999
+  },
+  "stuffed_peppers": {
+    "available": true,
+    "quantity": 999
+  },
+  "bacon_fries": {
+    "available": true,
+    "quantity": 999
+  },
+  "falafel": {
+    "available": true,
+    "quantity": 999
+  },
+  "samosa": {
+    "available": true,
+    "quantity": 999
+  },
+  "spicy_pizza": {
+    "available": true,
+    "quantity": 999
+  },
+  "frutti_di_mare_pizza": {
+    "available": true,
+    "quantity": 999
+  },
+  "veggie_bagel": {
+    "available": true,
+    "quantity": 999
+  },
+  "gingerbread_cookie": {
+    "available": true,
+    "quantity": 999
+  },
+  "cookie_cupcake": {
+    "available": true,
+    "quantity": 999
+  },
+  "plain_waffles": {
+    "available": true,
+    "quantity": 999
+  },
+  "berry_waffles": {
+    "available": true,
+    "quantity": 999
+  },
+  "blueberry_waffles": {
+    "available": true,
+    "quantity": 999
+  },
+  "breakfast_waffles": {
+    "available": true,
+    "quantity": 999
+  },
+  "bacon_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "red_berry_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "fish_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "blueberry_cheesecake": {
+    "available": true,
+    "quantity": 999
+  },
+  "feta_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "potato_feta_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "fancy_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "pineapple_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "plain_donut": {
+    "available": true,
+    "quantity": 999
+  },
+  "summer_rolls": {
+    "available": true,
+    "quantity": 999
+  },
+  "sprinkled_donut": {
+    "available": true,
+    "quantity": 999
+  },
+  "crunchy_donut": {
+    "available": true,
+    "quantity": 999
+  },
+  "cream_donut": {
+    "available": true,
+    "quantity": 999
+  },
+  "bacon_donut": {
+    "available": true,
+    "quantity": 999
+  },
+  "fruit_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "hand_pies": {
+    "available": true,
+    "quantity": 999
+  },
+  "passion_fruit_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "filled_donut": {
+    "available": true,
+    "quantity": 999
+  },
+  "banana_pancakes": {
+    "available": true,
+    "quantity": 999
+  },
+  "mushroom_pot_pie": {
+    "available": true,
+    "quantity": 999
+  },
+  "tart_dressing": {
+    "available": true,
+    "quantity": 999
+  },
+  "macaroon": {
+    "available": true,
+    "quantity": 999
+  },
+  "pomegranate_cake": {
+    "available": true,
+    "quantity": 999
+  },
+  "plain_cupcake": {
+    "available": true,
+    "quantity": 999
+  },
+  "guava_cupcake": {
+    "available": true,
+    "quantity": 999
+  },
+  "tropical_cupcake": {
+    "available": true,
+    "quantity": 999
+  },
+  "berry_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "green_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "peanut_butter_milkshake": {
+    "available": true,
+    "quantity": 999
+  },
+  "yogurt_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "cucumber_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "mixed_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "black_sesame_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "cocoa_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "plum_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "tropical_smoothie": {
+    "available": true,
+    "quantity": 999
+  },
+  "vanilla_milkshake": {
+    "available": true,
+    "quantity": 999
+  },
+  "mocha_milkshake": {
+    "available": true,
+    "quantity": 999
+  },
+  "fruity_milkshake": {
+    "available": true,
+    "quantity": 999
+  },
+  "syrup": {
+    "available": true,
+    "quantity": 999
+  },
+  "honey": {
+    "available": true,
+    "quantity": 999
+  },
+  "honey_popcorn": {
+    "available": true,
+    "quantity": 999
+  },
+  "beeswax": {
+    "available": true,
+    "quantity": 999
+  },
+  "soy_sauce": {
+    "available": true,
+    "quantity": 999
+  },
+  "bean_dip": {
+    "available": true,
+    "quantity": 999
+  },
+  "olive_oil": {
+    "available": true,
+    "quantity": 999
+  },
+  "mayonnaise": {
+    "available": true,
+    "quantity": 999
+  },
+  "lemon_curd": {
+    "available": true,
+    "quantity": 999
+  },
+  "olive_dip": {
+    "available": true,
+    "quantity": 999
+  },
+  "tomato_sauce": {
+    "available": true,
+    "quantity": 999
+  },
+  "salsa": {
+    "available": true,
+    "quantity": 999
+  },
+  "honey_soap": {
+    "available": true,
+    "quantity": 999
+  },
+  "pickles": {
+    "available": true,
+    "quantity": 999
+  },
+  "hummus": {
+    "available": true,
+    "quantity": 999
+  },
+  "honey_face_mask": {
+    "available": true,
+    "quantity": 999
+  },
+  "guava_compote": {
+    "available": true,
+    "quantity": 999
+  },
+  "sesame_ice_cream": {
+    "available": true,
+    "quantity": 999
+  },
+  "coconut_ice_cream": {
+    "available": true,
+    "quantity": 999
+  },
+  "plain_yogurt": {
+    "available": true,
+    "quantity": 999
+  },
+  "strawberry_yogurt": {
+    "available": true,
+    "quantity": 999
+  },
+  "fruit_sorbet": {
+    "available": true,
+    "quantity": 999
+  },
+  "tropical_yogurt": {
+    "available": true,
+    "quantity": 999
+  },
+  "popcorn": {
+    "available": true,
+    "quantity": 999
+  },
+  "buttered_popcorn": {
+    "available": true,
+    "quantity": 999
+  },
+  "chili_popcorn": {
+    "available": true,
+    "quantity": 999
+  },
+  "candy_bouquet": {
+    "available": true,
+    "quantity": 999
+  },
+  "rich_fudge": {
+    "available": true,
+    "quantity": 999
+  },
+  "fried_candy_bar": {
+    "available": true,
+    "quantity": 999
+  },
+  "dried_fruit": {
+    "available": true,
+    "quantity": 999
+  },
+  "mint_fudge": {
+    "available": true,
+    "quantity": 999
+  },
+  "chili_fudge": {
+    "available": true,
+    "quantity": 999
+  },
+  "lemon_fudge": {
+    "available": true,
+    "quantity": 999
+  },
+  "peanut_fudge": {
+    "available": true,
+    "quantity": 999
+  },
+  "steamed_mussels": {
+    "available": true,
+    "quantity": 999
+  },
+  "roasted_tomatoes": {
+    "available": true,
+    "quantity": 999
+  },
+  "spicy_bean_doner": {
+    "available": true,
+    "quantity": 999
+  },
+  "grilled_mussels": {
+    "available": true,
+    "quantity": 999
+  },
+  "baked_potato": {
+    "available": true,
+    "quantity": 999
+  },
+  "casserole": {
+    "available": true,
+    "quantity": 999
+  },
+  "espresso": {
+    "available": true,
+    "quantity": 999
+  },
+  "caffe_latte": {
+    "available": true,
+    "quantity": 999
+  },
+  "chocolate_popcorn": {
+    "available": true,
+    "quantity": 999
+  },
+  "caffe_mocha": {
+    "available": true,
+    "quantity": 999
+  },
+  "raspberry_mocha": {
+    "available": true,
+    "quantity": 999
+  },
+  "lobster_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "lamb_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "hot_chocolate": {
+    "available": true,
+    "quantity": 999
+  },
+  "mussel_chowder": {
+    "available": true,
+    "quantity": 999
+  },
+  "asparagus_quiche": {
+    "available": true,
+    "quantity": 999
+  },
+  "asparagus_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "fish_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "tower_doner_supreme": {
+    "available": true,
+    "quantity": 999
+  },
+  "caramel_latte": {
+    "available": true,
+    "quantity": 999
+  },
+  "snack_mix": {
+    "available": true,
+    "quantity": 999
+  },
+  "cabbage_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "grilled_asparagus": {
+    "available": true,
+    "quantity": 999
+  },
+  "fried_rice": {
+    "available": true,
+    "quantity": 999
+  },
+  "lamb_stir_fry": {
+    "available": true,
+    "quantity": 999
+  },
+  "onion_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "gnocchi": {
+    "available": true,
+    "quantity": 999
+  },
+  "winter_veggies": {
+    "available": true,
+    "quantity": 999
+  },
+  "rice_noodles": {
+    "available": true,
+    "quantity": 999
+  },
+  "mussel_linguine": {
+    "available": true,
+    "quantity": 999
+  },
+  "veggie_platter": {
+    "available": true,
+    "quantity": 999
+  },
+  "hot_dog": {
+    "available": true,
+    "quantity": 999
+  },
+  "tofu_dog": {
+    "available": true,
+    "quantity": 999
+  },
+  "colourful_omelet": {
+    "available": true,
+    "quantity": 999
+  },
+  "spring_omelet": {
+    "available": true,
+    "quantity": 999
+  },
+  "corn_dog": {
+    "available": true,
+    "quantity": 999
+  },
+  "affogato": {
+    "available": true,
+    "quantity": 999
+  },
+  "lobster_pasta": {
+    "available": true,
+    "quantity": 999
+  },
+  "cheese_omelet": {
+    "available": true,
+    "quantity": 999
+  },
+  "green_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "onion_dog": {
+    "available": true,
+    "quantity": 999
+  },
+  "milk_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "bell_pepper_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "chocolate_fondue": {
+    "available": true,
+    "quantity": 999
+  },
+  "honey_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "broccoli_pasta": {
+    "available": true,
+    "quantity": 999
+  },
+  "rice_omelet": {
+    "available": true,
+    "quantity": 999
+  },
+  "lemon_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "bacon_fondue": {
+    "available": true,
+    "quantity": 999
+  },
+  "peanut_noodles": {
+    "available": true,
+    "quantity": 999
+  },
+  "broccoli_soup": {
+    "available": true,
+    "quantity": 999
+  },
+  "potato_omelet": {
+    "available": true,
+    "quantity": 999
+  },
+  "iced_banana_latte": {
+    "available": true,
+    "quantity": 999
+  },
+  "apple_ginger_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "orange_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "tofu_stir_fry": {
+    "available": true,
+    "quantity": 999
+  },
+  "grilled_eggplant": {
+    "available": true,
+    "quantity": 999
+  },
+  "cheese_fondue": {
+    "available": true,
+    "quantity": 999
+  },
+  "iced_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "tea_pot": {
+    "available": true,
+    "quantity": 999
+  },
+  "chocolate_roll": {
+    "available": true,
+    "quantity": 999
+  },
+  "mint_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "chili_poppers": {
+    "available": true,
+    "quantity": 999
+  },
+  "kimchi": {
+    "available": true,
+    "quantity": 999
+  },
+  "eggplant_parmesan": {
+    "available": true,
+    "quantity": 999
+  },
+  "tropical_fondue": {
+    "available": true,
+    "quantity": 999
+  },
+  "chamomile_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "chickpea_stew": {
+    "available": true,
+    "quantity": 999
+  },
+  "pomegranate_tea": {
+    "available": true,
+    "quantity": 999
+  },
+  "chili_stew": {
+    "available": true,
+    "quantity": 999
+  },
+  "winter_stew": {
+    "available": true,
+    "quantity": 999
+  },
+  "chocolate_waffles": {
+    "available": true,
+    "quantity": 999
+  },
+  "breakfast_bowl": {
+    "available": true,
+    "quantity": 999
+  },
+  "apple_porridge": {
+    "available": true,
+    "quantity": 999
+  },
+  "sweet_porridge": {
+    "available": true,
+    "quantity": 999
+  },
+  "fresh_porridge": {
+    "available": true,
+    "quantity": 999
+  },
+  "lamb_doner_wrap": {
+    "available": true,
+    "quantity": 999
+  },
+  "bean_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "seafood_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "peanut_butter_and_jelly_sandwich": {
+    "available": true,
+    "quantity": 999
+  },
+  "beetroot_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "spicy_bean_taco": {
+    "available": true,
+    "quantity": 999
+  },
+  "summer_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "mushroom_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "goat_cheese_toast": {
+    "available": true,
+    "quantity": 999
+  },
+  "orange_salad": {
+    "available": true,
+    "quantity": 999
+  },
+  "mussel_nigiri": {
+    "available": true,
+    "quantity": 999
+  },
+  "lobster_skewer": {
+    "available": true,
+    "quantity": 999
+  },
+  "spicy_fish": {
+    "available": true,
+    "quantity": 999
+  },
+  "canned_fish": {
+    "available": true,
+    "quantity": 999
+  },
+  "fish_skewer": {
+    "available": true,
+    "quantity": 999
+  },
+  "sweater": {
+    "available": true,
+    "quantity": 999
+  },
+  "cotton_fabric": {
+    "available": true,
+    "quantity": 999
+  },
+  "blue_woolly_hat": {
+    "available": true,
+    "quantity": 999
+  },
+  "cotton_shirt": {
+    "available": true,
+    "quantity": 999
+  },
+  "blue_sweater": {
+    "available": true,
+    "quantity": 999
+  },
+  "wooly_chaps": {
+    "available": true,
+    "quantity": 999
+  },
+  "violet_dress": {
+    "available": true,
+    "quantity": 999
+  },
+  "bracelet": {
+    "available": true,
+    "quantity": 999
+  },
+  "necklace": {
+    "available": true,
+    "quantity": 999
+  },
+  "diamond_ring": {
+    "available": true,
+    "quantity": 999
+  },
+  "iron_bracelet": {
+    "available": true,
+    "quantity": 999
+  },
+  "red_scarf": {
+    "available": true,
+    "quantity": 999
+  },
+  "strawberry_candle": {
+    "available": true,
+    "quantity": 999
+  },
+  "rustic_bouquet": {
+    "available": true,
+    "quantity": 999
+  },
+  "pillow": {
+    "available": true,
+    "quantity": 999
+  },
+  "raspberry_candle": {
+    "available": true,
+    "quantity": 999
+  },
+  "blanket": {
+    "available": true,
+    "quantity": 999
+  },
+  "bright_bouquet": {
+    "available": true,
+    "quantity": 999
+  },
+  "lemon_essential_oil": {
+    "available": true,
+    "quantity": 999
+  },
+  "cloche_hat": {
+    "available": true,
+    "quantity": 999
+  },
+  "flower_shawl": {
+    "available": true,
+    "quantity": 999
+  },
+  "lemon_candle": {
+    "available": true,
+    "quantity": 999
+  },
+  "top_hat": {
+    "available": true,
+    "quantity": 999
+  },
+  "gracious_bouquet": {
+    "available": true,
+    "quantity": 999
+  },
+  "sun_hat": {
+    "available": true,
+    "quantity": 999
+  },
+  "chamomile_essential_oil": {
+    "available": true,
+    "quantity": 999
+  },
+  "ginger_essential_oil": {
+    "available": true,
+    "quantity": 999
+  },
+  "lemon_lotion": {
+    "available": true,
+    "quantity": 999
+  },
+  "colorful_candles": {
+    "available": true,
+    "quantity": 999
+  },
+  "mint_essential_oil": {
+    "available": true,
+    "quantity": 999
+  },
+  "flower_crown": {
+    "available": true,
+    "quantity": 999
+  },
+  "birthday_bouquet": {
+    "available": true,
+    "quantity": 999
+  },
+  "soft_bouquet": {
+    "available": true,
+    "quantity": 999
+  },
+  "exfoliating_soap": {
+    "available": true,
+    "quantity": 999
+  },
+  "floral_candle": {
+    "available": true,
+    "quantity": 999
+  },
+  "potted_plant": {
+    "available": true,
+    "quantity": 999
+  },
+  "flower_pendant": {
+    "available": true,
+    "quantity": 999
+  },
+  "clay_mug": {
+    "available": true,
+    "quantity": 999
+  },
+  "veggie_bouquet": {
+    "available": true,
+    "quantity": 999
+  },
+  "fresh_diffuser": {
+    "available": true,
+    "quantity": 999
+  },
+  "zesty_perfume": {
+    "available": true,
+    "quantity": 999
+  },
+  "calming_diffuser": {
+    "available": true,
+    "quantity": 999
+  },
+  "rich_soap": {
+    "available": true,
+    "quantity": 999
+  },
+  "saw": {
+    "available": true,
+    "quantity": 999
+  },
+  "axe": {
+    "available": true,
+    "quantity": 999
+  },
+  "shovel": {
+    "available": true,
+    "quantity": 999
+  },
+  "pickaxe": {
+    "available": true,
+    "quantity": 999
+  },
+  "barn_tools_bundle": {
+    "available": true,
+    "quantity": 999
+  }
+}

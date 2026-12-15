@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hay Day Shop 2 — Catalog & Order</title>
+  <meta name="theme-color" content="#2f6b3a">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚜</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-emoji" aria-hidden="true">🚜</span>
+        <div class="brand-text">
+          <h1 id="shopName">Hay Day Shop 2</h1>
+          <p class="brand-sub">Hay Day products in packs of 50 — order by quantity and contact on Telegram.</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <label class="search" aria-label="Search">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="Search products..." autocomplete="off">
+        </label>
+        <button id="adminButton" class="cart-button" type="button" aria-label="Shop admin">
+          <span aria-hidden="true">⚙️</span>
+          <span>Admin</span>
+        </button>
+        <button id="cartButton" class="cart-button" type="button" aria-label="Cart">
+          <span aria-hidden="true">🧺</span>
+          <span>Cart</span>
+          <span id="cartCount" class="cart-count" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="configBanner" class="banner" hidden>
+    ⚠️ Ordering is not enabled right now. You can browse the catalog, but sending orders is paused.
+  </div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <h2>Everything your farm needs, in packs of 50</h2>
+        <p>Pick your items, choose how many packs, and send the order — we reply on Telegram.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong id="productCount">0</strong><span>Products</span></div>
+        <div class="stat"><strong id="categoryCount">0</strong><span>Categories</span></div>
+        <div class="stat"><strong>50</strong><span>Per pack</span></div>
+      </div>
+    </section>
+
+    <nav id="categoryChips" class="chips" aria-label="Categories"></nav>
+
+    <section>
+      <div class="section-head">
+        <h2 id="sectionTitle">All products</h2>
+        <span id="resultCount" class="muted"></span>
+      </div>
+      <div id="productGrid" class="grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty" hidden>
+        <span class="empty-emoji" aria-hidden="true">🧺</span>
+        <p>No matching results. Try another search word or category.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>This website is an order organizer only and is not affiliated with Supercell.</p>
+    <p class="muted">Hay Day is a trademark of Supercell — product images are for identification only.</p>
+  </footer>
+
+  <div id="cartOverlay" class="overlay" hidden></div>
+  <aside id="cartDrawer" class="drawer" aria-label="Order cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Order cart</h2>
+      <button id="closeCart" class="icon-button" type="button" aria-label="Close">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div id="cartEmpty" class="cart-empty">
+      <span aria-hidden="true">🧺</span>
+      <p>Your cart is empty. Add items from the catalog.</p>
+    </div>
+    <div class="drawer-foot">
+      <div class="cart-summary">
+        <span id="cartSummaryText">0 packs</span>
+        <button id="clearCart" class="link-button" type="button">Clear cart</button>
+      </div>
+      <button id="checkoutButton" class="primary-button" type="button" disabled>Send order</button>
+    </div>
+  </aside>
+
+  <div id="checkoutOverlay" class="overlay" hidden></div>
+  <div id="checkoutModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal-head">
+      <h2 id="checkoutTitle">Order details</h2>
+      <button id="closeCheckout" class="icon-button" type="button" aria-label="Close">✕</button>
+    </div>
+    <form id="orderForm" class="order-form" novalidate>
+      <label class="field">
+        <span class="label">Name <em>*</em></span>
+        <input id="customerName" maxlength="100" required placeholder="Your name or farm name">
+      </label>
+      <label class="field">
+        <span class="label">Telegram username <em>*</em></span>
+        <input id="customerContact" maxlength="33" required dir="ltr" inputmode="text" pattern="@[A-Za-z0-9_]{3,32}" placeholder="@username">
+        <small class="muted">Enter only your Telegram username (example: @username) — no WhatsApp or Supercell ID.</small>
+      </label>
+      <label class="field">
+        <span class="label">Notes (optional)</span>
+        <textarea id="orderNotes" maxlength="500" rows="3" placeholder="Any extra details..."></textarea>
+      </label>
+      <input id="trapField" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="order-preview">
+        <span>Order summary</span>
+        <span id="orderPreview" class="muted"></span>
+      </div>
+      <button id="submitOrder" class="primary-button" type="submit">Confirm & send</button>
+      <p id="formError" class="form-error" hidden></p>
+    </form>
+  </div>
+
+  <div id="adminOverlay" class="overlay" hidden></div>
+  <div id="adminModal" class="modal admin-modal" role="dialog" aria-modal="true" aria-labelledby="adminTitle" hidden>
+    <div class="modal-head">
+      <h2 id="adminTitle">Shop admin</h2>
+      <button id="closeAdmin" class="icon-button" type="button" aria-label="Close">×</button>
+    </div>
+    <form id="adminLoginForm" class="order-form">
+      <label class="field">
+        <span class="label">Admin password</span>
+        <input id="adminPassword" type="password" maxlength="100" required placeholder="Enter password">
+      </label>
+      <button class="primary-button" type="submit">Sign in</button>
+      <p id="adminError" class="form-error" hidden></p>
+    </form>
+    <div id="adminPanel" hidden>
+      <p class="muted">Update availability and the number of packs for each product. Quantity means packs (50 items per pack).</p>
+      <div id="adminList" class="admin-list"></div>
+      <button id="saveAdmin" class="primary-button" type="button">Save changes</button>
+    </div>
+  </div>
+
+  <div id="successOverlay" class="overlay" hidden></div>
+  <div id="successModal" class="modal success" role="dialog" aria-modal="true" hidden>
+    <div class="success-icon" aria-hidden="true">✅</div>
+    <h2>We received your order!</h2>
+    <p>Your order number:</p>
+    <div class="order-id">
+      <code id="successOrderId">—</code>
+      <button id="copyOrderId" class="icon-button" type="button" aria-label="Copy order number">📋</button>
+    </div>
+    <p class="muted">We will contact you on the contact you entered.</p>
+    <button id="successClose" class="primary-button" type="button">Done</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
