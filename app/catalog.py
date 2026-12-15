@@ -353,7 +353,7 @@ PRODUCTS = [
     {"id": "axe", "name": "Axe", "emoji": "🪓", "category": "supplies", "pack_size": 50},
     {"id": "shovel", "name": "Shovel", "emoji": "🥄", "category": "supplies", "pack_size": 50},
     {"id": "pickaxe", "name": "Pickaxe", "emoji": "⛏️", "category": "supplies", "pack_size": 50},
-    {"id": "barn_tools_bundle", "name": "Barn Tools Bundle", "emoji": "🏚️", "category": "supplies", "pack_size": 50},
+    {"id": "barn_tools_bundle", "name": "Barn Tools Bundle", "emoji": "🏚️", "category": "supplies", "pack_size": 50, "pack_label": "29/30/30"},
 ]
 
 

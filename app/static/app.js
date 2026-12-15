@@ -147,7 +147,7 @@ function setDraft(id, value) {
 }
 
 function packLabel(product) {
-  return `Pack of ${product.pack_size || 50}`;
+  return product.pack_label || `Pack of ${product.pack_size || 50}`;
 }
 
 /* ---------------- Rendering ---------------- */

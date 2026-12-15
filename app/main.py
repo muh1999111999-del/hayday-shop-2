@@ -201,10 +201,11 @@ async def create_order(payload: OrderCreate, request: Request) -> dict:
     for product_id, quantity in merged.items():
         product = catalog.PRODUCT_BY_ID[product_id]
         pack_size = catalog.pack_size_for(product)
+        pack_text = product.get("pack_label") or f"pack of {pack_size}"
         lines.append(
             (
                 product["emoji"],
-                f"{product['name']} (pack of {pack_size})",
+                f"{product['name']} ({pack_text})",
                 quantity,
             )
         )
