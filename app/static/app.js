@@ -12,7 +12,7 @@ const state = {
   cart: loadCart(),
   drafts: new Map(),
   configured: true,
-  shopName: "Hay Day Shop 2",
+  shopName: "Hay Day Shop",
   submitting: false,
   adminToken: "",
 };

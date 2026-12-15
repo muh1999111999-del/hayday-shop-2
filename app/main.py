@@ -95,7 +95,7 @@ def read_catalog() -> dict:
             }
         )
     return {
-        "shop_name": os.getenv("SHOP_NAME", "Hay Day Shop 2"),
+        "shop_name": os.getenv("SHOP_NAME", "Hay Day Shop"),
         "owner_contact": os.getenv("OWNER_CONTACT", ""),
         "contact_type": "telegram",
         "configured": telegram.is_configured(),

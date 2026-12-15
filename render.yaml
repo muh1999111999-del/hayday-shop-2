@@ -11,7 +11,7 @@ services:
       - key: TELEGRAM_CHAT_ID
         sync: false
       - key: SHOP_NAME
-        value: Hay Day Shop 2
+        value: Hay Day Shop
       - key: ADMIN_PASSWORD
         sync: false
       - key: STOCK_REPO
